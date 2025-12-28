@@ -15,7 +15,8 @@ int gatewayPort = 8082;              // Default Traccar gateway port
 String gatewayToken = "***REMOVED***";  // If token-based auth is enabled
 
 // Phone numbers to send SMS
-String phoneNumbers[] = {"***REMOVED***", "***REMOVED***", "***REMOVED***"};
+// Emergency contact phone numbers (configure these in config.h)
+String phoneNumbers[] = {"+94771234567", "+94779876543", "+94112345678"};
 int numPhones = 3;
 
 void setup() {
