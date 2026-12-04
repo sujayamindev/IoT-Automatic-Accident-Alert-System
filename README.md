@@ -249,7 +249,7 @@ IoT-Automatic-Accident-Alert-System/
 │   │   ├── main.ino           # Entry point
 │   │   └── src/               # Modular components
 │   │       ├── config.h       # Configuration (not in repo)
-│   │       ├── config.h.example
+│   │       ├── config.example.h
 │   │       ├── MPU.h/cpp      # Accelerometer module
 │   │       ├── GPS.h/cpp      # GPS module
 │   │       ├── SIM.h/cpp      # GSM/GPRS module
@@ -312,7 +312,7 @@ cd IoT-Automatic-Accident-Alert-System
 
 ```bash
 # Firmware
-cp firmware/main/src/config.h.example firmware/main/src/config.h
+cp firmware/main/src/config.example.h firmware/main/src/config.h
 # Edit config.h with your WiFi, phone numbers, etc.
 
 # Backend

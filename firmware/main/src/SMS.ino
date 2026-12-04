@@ -4,15 +4,15 @@
 #include <HTTPClient.h>
 
 // WiFi credentials
-const char* ssid = "***REMOVED***";
-const char* password = "***REMOVED***";
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 // Traccar SMS Gateway settings
-String gatewayIP = "***REMOVED***";  // Your Android phone IP address
+String gatewayIP = "192.168.1.100";  // Your Android phone IP address
 int gatewayPort = 8082;              // Default Traccar gateway port
 
 // Gateway authentication (check in Traccar app settings)
-String gatewayToken = "***REMOVED***";  // If token-based auth is enabled
+String gatewayToken = "YOUR_GATEWAY_TOKEN";  // If token-based auth is enabled
 
 // Phone numbers to send SMS
 // Emergency contact phone numbers (configure these in config.h)
