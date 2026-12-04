@@ -10,17 +10,17 @@
 #include <ThingSpeak.h>
 
 // WiFi Configuration
-const char* WIFI_SSID = "***REMOVED***";      // Replace with your WiFi SSID
-const char* WIFI_PASSWORD = "***REMOVED***";  // Replace with your WiFi password
+const char* WIFI_SSID = "YOUR_WIFI_SSID";      // Replace with your WiFi SSID
+const char* WIFI_PASSWORD = "YOUR_WIFI_PASSWORD";  // Replace with your WiFi password
 
 // ThingSpeak Configuration
 // Channel 1 - MPU6050 Data
 unsigned long TS_CHANNEL_MPU = 3166038;  // Replace with your Channel ID
-const char* TS_WRITE_API_KEY_MPU = "***REMOVED***";  // Replace with your Write API Key
+const char* TS_WRITE_API_KEY_MPU = "YOUR_MPU_WRITE_API_KEY";  // Replace with your Write API Key
 
 // Channel 2 - GPS Data
 unsigned long TS_CHANNEL_GPS = 3171327;  // Replace with your Channel ID
-const char* TS_WRITE_API_KEY_GPS = "***REMOVED***";  // Replace with your Write API Key
+const char* TS_WRITE_API_KEY_GPS = "YOUR_GPS_WRITE_API_KEY";  // Replace with your Write API Key
 
 // Buffer Configuration
 #define UPLOAD_INTERVAL 15000  // Upload interval in milliseconds (15 seconds)
